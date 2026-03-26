@@ -1,0 +1,50 @@
+/* TASK 1: The Global Reset is missing something crucial. 
+   Add the property that includes padding and borders in the element's total width and height. */
+@font-face {
+    font-family: 'myFont';
+    src: url(Oswald-VariableFont_wght.ttf);
+}
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body { font-family: sans-serif; background-color: #e4d8bb; overflow-x: hidden; }
+.navbar { font-family: 'myFont'; background: #917721; color: rgb(252, 252, 189); padding: 15px; display: flex; justify-content: space-between; }
+.navbar a { color: #232323; text-decoration: underline; }
+
+/* TASK 2: Use Google Fonts or @font-face to make this heading look like a classic book title */
+.fancy-heading {
+    font-family: 'myFont';
+    font-size: 3rem;
+    color: #917721;
+    margin-bottom: 20px;
+}
+
+/* The Bug: This container is 100vw, but with 50px padding, it becomes 100vw + 100px. 
+   If Task 1 is done correctly, this bug will disappear automatically! */
+.book-container {
+    width: 100vw;
+    padding: 50px; 
+    background: #e4d8bb;
+}
+
+/* TASK 3: Apply CSS Multiple Columns here */
+.long-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+.container{
+    background-color: azure;
+    padding: 15px;
+    text-align: center;
+}
+        .newspaper{
+            border-radius: 12px;
+            margin: 10px;
+    background-color: #888740;
+    padding: 20px;
+    border-left: 6px solid #5a3e2b; 
+   column-count: 3;
+ }
